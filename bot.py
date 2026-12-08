@@ -6,7 +6,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # ============== الإعدادات ==============
-TOKEN = os.environ.get("BOT_TOKEN", "ضع_التوكن_هنا")
+TOKEN = "9151083509:AAGV27GpnWaVjO09mTpwi2lnqgEyaJPjtcM"
 DB_PATH = "game.db"
 
 MAX_HEALTH = 100
