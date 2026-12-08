@@ -211,7 +211,7 @@ def main():
     app = ApplicationBuilder().token(TOKEN).build()
 
     app.add_handler(CommandHandler("start", start))
-    app.add_handler(CommandHandler("shoot", shoot))
+    app.add_handler(CommandHandler("اهجم", shoot))
     app.add_handler(CommandHandler("reload", reload_ammo))
     app.add_handler(CommandHandler("heal", heal))
     app.add_handler(CommandHandler("stats", stats))
